@@ -3,7 +3,7 @@ project:
 
 website:
   title: "The Entropy Lab"
-  site-url: https://missentropy.github.io
+  site-url: https://blog.missentropy.com
   navbar:
     background: "#fbfbf9"
     foreground: "#1c1c1b"
