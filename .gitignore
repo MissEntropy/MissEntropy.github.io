@@ -1,0 +1,8 @@
+# Private notes for Claude Code, never published
+CLAUDE.md
+
+# Quarto build output, regenerated on every render
+/_site/
+/.quarto/
+
+**/*.quarto_ipynb

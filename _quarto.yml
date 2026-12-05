@@ -1,0 +1,43 @@
+project:
+  type: website
+
+website:
+  title: "The Entropy Lab"
+  site-url: https://missentropy.github.io
+  navbar:
+    background: "#fbfbf9"
+    foreground: "#1c1c1b"
+    right:
+      - text: Feed
+        href: index.qmd
+      - about.qmd
+  search:
+    location: navbar
+    type: overlay
+  page-footer:
+    background: "#fbfbf9"
+    border: true
+    center:
+      - icon: github
+        href: https://github.com/MissEntropy
+        aria-label: GitHub
+      - icon: twitter-x
+        href: https://x.com/MissEntropy1
+        aria-label: X
+      - icon: rss
+        href: index.xml
+        aria-label: RSS feed
+      # Switch on once yo@missentropy.com works:
+      # - icon: envelope
+      #   href: mailto:yo@missentropy.com
+      #   aria-label: Email
+
+format:
+  html:
+    theme: theme.scss
+    mainfont: "Source Serif 4"
+    backgroundcolor: "#fbfbf9"
+    fontcolor: "#1c1c1b"
+    anchor-sections: false
+    grid:
+      body-width: 640px

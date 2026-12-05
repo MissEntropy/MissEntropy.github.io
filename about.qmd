@@ -1,0 +1,5 @@
+---
+title: "About"
+---
+
+MissEntropy builds odd things, works with machine learning and writes short stories. This is where the experiments land, including the ones that don't work.

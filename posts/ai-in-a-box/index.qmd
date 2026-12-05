@@ -1,0 +1,20 @@
+---
+title: "There's an AI going into a box"
+date: 2026-12-05
+categories: [builds, ai_in_a_box]
+description: "It looks like an ordinary small wooden box. It has a lock. Now and then it might blink, or click, and wait to see whether you noticed."
+---
+
+*Draft: this post is a placeholder for you to edit.*
+
+## The idea
+
+What is going into the box, and why?
+
+## The plan
+
+The first steps of the build.
+
+## What's next
+
+What the next post will cover.

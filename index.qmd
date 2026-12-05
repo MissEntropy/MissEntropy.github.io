@@ -1,0 +1,11 @@
+---
+pagetitle: "The Entropy Lab"
+listing:
+  contents: posts
+  sort: "date desc"
+  date-format: "D MMM YYYY"
+  template: feed.ejs
+  feed: true
+---
+
+Yo. I build odd things, work with machine learning and write short stories.

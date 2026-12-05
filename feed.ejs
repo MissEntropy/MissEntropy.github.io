@@ -1,0 +1,15 @@
+```{=html}
+<div class="list feed">
+<% for (const item of items) { %>
+  <article class="feed-post" <%= metadataAttrs(item) %>>
+    <p class="feed-meta">
+      <% if (item.date) { %><%= item.date %><% } %>
+      <% if (item.categories) { %> · <%= item.categories.join(", ") %><% } %>
+    </p>
+    <h2 class="feed-title"><a href="<%- item.path %>" target="_blank" rel="noopener"><%= item.title %></a></h2>
+    <% if (item.description) { %><p class="feed-opening"><%= item.description %></p><% } %>
+    <a class="feed-more" href="<%- item.path %>" target="_blank" rel="noopener">Keep reading ↗</a>
+  </article>
+<% } %>
+</div>
+```

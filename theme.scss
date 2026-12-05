@@ -1,0 +1,72 @@
+/*-- scss:defaults --*/
+
+// Load Source Serif 4 from Google Fonts
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600&display=swap");
+
+// Colors Quarto has no option for
+$text-muted: #63635f;
+$border-color: #d8d8d3;
+$link-color: #1c1c1b;
+
+/*-- scss:rules --*/
+
+// Thin line under the header
+.navbar {
+  border-bottom: 1px solid $border-color;
+}
+
+// Keep the header contents inside the same 640px column as the page
+.navbar .navbar-container {
+  max-width: calc(640px + 2rem);
+  margin: 0 auto;
+}
+
+// Feed: posts stacked with space between them
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 28px;
+}
+
+// Each post in a white frame with a thin border
+.feed-post {
+  background: #ffffff;
+  border: 1px solid $border-color;
+  padding: 24px;
+}
+
+// Date and category: small and grey
+.feed-meta {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: $text-muted;
+}
+
+// Title: no underline or rule below it
+.feed-title {
+  margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 1.3;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.feed-title a {
+  text-decoration: none;
+}
+
+.feed-opening {
+  margin: 0 0 10px;
+}
+
+// "Keep reading": bold and underlined
+.feed-more {
+  font-weight: 600;
+}
+
+// Footer icons a little larger than Quarto's default, with room between them
+.nav-footer .bi {
+  font-size: 18px;
+  margin: 0 0.4rem;
+}
