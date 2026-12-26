@@ -70,3 +70,19 @@ $link-color: #1c1c1b;
   font-size: 18px;
   margin: 0 0.4rem;
 }
+
+// More breathing room around separator lines (*** in Markdown)
+hr {
+  margin: 2.5rem 0;
+}
+
+// Text written by the agents: use ::: {.agents} in a page
+.agents {
+  background: #efefeb;
+  padding: 24px 28px;
+  margin: 2rem 0;
+}
+
+.agents p:last-child {
+  margin-bottom: 0;
+}

@@ -35,13 +35,15 @@ The goal was to go live as fast as possible, so every choice is the most straigh
 ## Decisions
 
 - **Quarto website.** Site settings live in `_quarto.yml`, styling in `theme.scss`, the feed's item layout in `feed.ejs`.
-- **Posts** live in `posts/<slug>/index.qmd`, with `title`, `date`, `categories` and `description` (shown in the feed). The home page lists them newest first and serves RSS.
+- **Posts** live in `posts/<slug>/index.qmd`, with `title`, `date`, `categories` and `description` (shown in the feed). The home page lists them newest first and serves RSS. Write prose one sentence per line (semantic line breaks), so diffs stay narrow.
 - **Look:** light only, Source Serif 4, one centered 640px column, framed posts. Prefer Quarto options over custom CSS, and CSS over JavaScript.
 - **Publishing:** a push to `main` builds and deploys the site through `.github/workflows/publish.yml` to GitHub Pages. There is no `gh-pages` branch and no CNAME file; the custom domain is a Pages setting. Keep the workflow's Quarto version the same as the local one.
+- **AI-written text** on the site always goes in a `::: {.agents}` block (the gray box, styled in `theme.scss`). Her own text stays plain; agents only suggest language fixes.
+- **Last updated** dates are written by hand, as `[Last updated: MMM YYYY]{.small .text-muted}` under the title. Update them when a page changes. Don't use `last-modified`: GitHub Actions builds from a fresh checkout, so it would show the deploy date.
 - **Domain:** `missentropy.com` is registered at Porkbun; `blog` is a CNAME record to `missentropy.github.io`.
 
 ## Rules
 
-- **Anonymity.** The repo is public and the author is pseudonymous. Never put real names, personal emails, employers, schools or locations in files, commits or config. MissEntropy commits as `MissEntropy <98898138+MissEntropy@users.noreply.github.com>`, set in the repo's local git config.
+- **Anonymity.** The repo is public and the author writes as MissEntropy. Her first name, Maya, and her country, Israel, may appear on the site. Never add her surname, personal email, schools, employers, lab, city or anything else that narrows her down to one person, in files, commits or config. Sharing more is her call, so ask first. MissEntropy commits as `MissEntropy <98898138+MissEntropy@users.noreply.github.com>`, set in the repo's local git config.
 - **A push to `main` goes live.** Check the site with `quarto preview` first, and push only with her OK.
 - **No em dashes** in site text.
