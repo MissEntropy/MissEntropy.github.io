@@ -37,6 +37,7 @@ The goal was to go live as fast as possible, so every choice is the most straigh
 - **Quarto website.** Site settings live in `_quarto.yml`, styling in `theme.scss`, the feed's item layout in `feed.ejs`.
 - **Posts** live in `posts/<slug>/index.qmd`, with `title`, `date`, `categories` and `description` (shown in the feed). The home page lists them newest first and serves RSS. Write prose one sentence per line (semantic line breaks), so diffs stay narrow.
 - **Look:** light only, Source Serif 4, one centered 640px column, framed posts. Prefer Quarto options over custom CSS, and CSS over JavaScript.
+- **Visual:** the entropy line, a wave that speeds up until it collapses into a mess, is the blog's own drawing. It lives in `images/entropy-line.svg`, with a PNG for link previews; `images/entropy-line.py` draws it.
 - **Publishing:** a push to `main` builds and deploys the site through `.github/workflows/publish.yml` to GitHub Pages. There is no `gh-pages` branch and no CNAME file; the custom domain is a Pages setting. Keep the workflow's Quarto version the same as the local one.
 - **AI-written text** on the site always goes in a `::: {.agents}` block (the gray box, styled in `theme.scss`). Her own text stays plain; agents only suggest language fixes.
 - **Last updated** dates are written by hand, as `[Last updated: MMM YYYY]{.small .text-muted}` under the title. Update them when a page changes. Don't use `last-modified`: GitHub Actions builds from a fresh checkout, so it would show the deploy date.

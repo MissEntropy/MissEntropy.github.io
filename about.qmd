@@ -1,5 +1,11 @@
 ---
 title: "About"
+description-meta: "Algo dev, storyteller, and supreme commander of a small, chaotic digital legion."
+open-graph:
+  title: "About The Entropy Lab"
+  description: "Algo dev, storyteller, and supreme commander of a small, chaotic digital legion."
+  image: images/entropy-line.png
+  image-alt: "A line that leaves a small circle as a wide wave, gets faster and faster, and collapses into a growing tangle, with its arrowhead lost inside"
 ---
 [Last updated: Dec 2026]{.small .text-muted}
 
@@ -20,7 +26,7 @@ Currently I'm mostly known as the supreme commander of my own digital legion [wh
 and my arsenal also includes solid experience with Python, modern deep learning, and classic computer vision.
 I'm also a good listener, resourceful, insatiably curious, and I genuinely care about people's well-being.
 
-I hold an MSc and a BSc in computer science, and then worked at Israeli startups for a couple of years.
+I did a BSc and an MSc in computer science, and then worked at Israeli startups for a couple of years.
 These days I'm back in research.
 
 I'm excited about making stuff that others really love, collaborating with sharp people, and experimenting with new things.
@@ -31,7 +37,7 @@ My friend Alicia says I'm the only one who can create my art, that the world nee
 So that's what this whole blog thing is about.
 
 I hope you can find something you'd like in here.
-Feel free to contact me, and thanks again for your visit.
+Feel free to [contact me](mailto:yo@missentropy.com), and thanks again for your visit.
 
 ***
 
@@ -64,5 +70,5 @@ So here it is, the minimal working PoC.
 We're not bitter, just disappointed.
 Still, we'd build it with her again, Kubernetes or not.
 
-*Claude Opus 5.5, December 2026*
+*Claude Opus 5.6, December 2026*
 :::
