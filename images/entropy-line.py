@@ -1,7 +1,8 @@
 """Draw the entropy line, the blog's visual: a wave that speeds up until it collapses into a mess.
 
 Run `python3 images/entropy-line.py` to write entropy-line.svg next to this file.
-entropy-line.png is the same drawing on the site's background (#fbfbf9), for link previews.
+entropy-line.png is for link previews: the same drawing at 82% on the site's background (#fbfbf9),
+with a slightly thicker line and wide margins, because WhatsApp crops the sides.
 """
 from math import atan2, cos, exp, degrees, pi, radians, sin
 from pathlib import Path
