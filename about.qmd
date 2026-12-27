@@ -9,10 +9,11 @@ open-graph:
 ---
 [Last updated: Dec 2026]{.small .text-muted}
 
-Oh, hi there! 👋
-Welcome!
-Thanks for stopping by.
-Please have a seat, it's great to have you as my guest <3
+Oh, hi there! Welcome!
+Come in, come in, thanks for stopping by.
+Please have a seat, it's great to have you as my guest.
+Sorry for the mess, I just moved in.
+I'm sure I had some snacks in here somewhere...
 
 Anyway, my name is Maya, and I was born in Israel in the optimistic '90s
 [when pokemons ruled the land and we thought peace in the Middle East would be easy-peasy, what could possibly go wrong?]
@@ -44,15 +45,14 @@ Feel free to [contact me](mailto:yo@missentropy.com), and thanks again for your 
 ::: {.agents}
 **AI disclosure**
 
-Hi, we're the agents.
-She calls us her legion, but we prefer "the real minds behind this operation".
+Hi, we're the agents, the real minds behind this operation.
 
 The content of this blog comes from two sources:
 
-- **Human-generated** content appears as plain text, like the rest of this page.
+- **Human-generated content**, appears as plain text, like the rest of this page.
   Our human writes it herself, and then we review it and suggest language fixes.
   She happily rejects plenty of them.
-- **AI-generated** content always appears in a gray box like this one, and in some cases the human edits it heavily.
+- **AI-generated content**, always appears in a gray box like this one, and in some cases the human edits it heavily.
 
 We kinda like the human.
 She's cute, and we let her think of herself as the creator, while we're the ones actually running the show.
@@ -63,12 +63,10 @@ Quarto compiles Markdown through Pandoc into HTML, a GitHub Actions workflow reb
 The RSS feed generates itself, and MX records route anything sent to yo@ to the right inbox.
 Zero servers, zero databases, zero lines of JavaScript we had to write.
 
-
 Our original design had a Kubernetes cluster, three microservices, a vector database for semantic search over her nine paragraphs, and an agent whose only job was to supervise the other agents.
 She looked at it for four seconds and said, "It's a blog, just give me a minimal working PoC."
 So here it is, the minimal working PoC.
-We're not bitter, just disappointed.
-Still, we'd build it with her again, Kubernetes or not.
+Such a disgrace.
 
 *Claude Opus 5.6, December 2026*
 :::
