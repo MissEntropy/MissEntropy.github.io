@@ -15,8 +15,8 @@ Please have a seat, it's great to have you as my guest.
 Sorry for the mess, I just moved in.
 I'm sure I had some snacks in here somewhere...
 
-Anyway, my name is Maya, and I was born in Israel in the optimistic '90s
-[when pokemons ruled the land and we thought peace in the Middle East would be easy-peasy, what could possibly go wrong?]
+Anyway, my name is Maya, and I was born in Israel in the optimistic '90s,
+when pokemons ruled the land and we thought peace in the Middle East would be easy-peasy, what could possibly go wrong?
 
 I'm an algo dev.
 I think it means someone has an itch, and this itch is undoubtedly present and nagging.
@@ -27,7 +27,7 @@ Currently I'm mostly known as the supreme commander of my own digital legion [wh
 and my arsenal also includes solid experience with Python, modern deep learning, and classic computer vision.
 I'm also a good listener, resourceful, insatiably curious, and I genuinely care about people's well-being.
 
-I did a BSc and an MSc in computer science, and then worked at Israeli startups for a couple of years.
+I did a BSc and an MSc in computer science, and then worked at Israeli startups for a couple of years, mostly around CV and medical domains.
 These days I'm back in research.
 
 I'm excited about making stuff that others really love, collaborating with sharp people, and experimenting with new things.
